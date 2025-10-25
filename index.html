@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Name - Software Development Archive</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/YOUR_FONT_AWESOME_KIT_CODE.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+    <header id="navbar">
+        <div class="container nav-content">
+            <span class="logo">Pavan Kumar</span>
+            <nav>
+                <a href="#hero">Home</a>
+                <a href="#projects">Archive</a>
+                <a href="#skills">Skills</a>
+                <a href="#about">Journey</a>
+                <a href="#contact" class="cta-button">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <section id="hero" class="hero-section">
+        <div class="container hero-content">
+            <img src="./Screenshot 2025-10-24 at 23.39.36.png" alt="Your Professional Photo" class="profile-photo">
+            <h1>Engineering Scalable Infrastructure for High-Performance Software Delivery.</h1>
+            <p class="subtitle">Aspiring Full-Stack Developer focused on leveraging DevOps practices and Artificial Intelligence tools to build resilient, intelligent systems. Documenting the technical journey from concept to deployment.</p>
+            <div class="hero-ctas">
+                <a href="#projects" class="primary-cta">View Featured Projects</a>
+                <a href="https://drive.google.com/file/d/1MN9bz7C2L84hFWUF-8L--HXiecbFsQhO/view?usp=sharing" target="_blank" class="secondary-cta">Resume</a>
+            </div>
+            <div class="social-links">
+                <a href="https://github.com/pavankumar8374" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+                <a href="https://www.linkedin.com/in/pavan-kumar-2a8a96271/" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects-section">
+        <div class="container">
+            <h2>01. The Projects Archive</h2>
+            <p class="section-description">A curated look at my technical journey, focusing on architectural decisions and measurable impact.</p>
+
+            <div class="project-card featured">
+                <span class="project-tag">Featured Project | 2025</span>
+                <h3>Automated Cart Abandonment Prediction Pipeline</h3>
+                <p class="stack-used">Stack: Python/Scikit-learn,Flask</p>
+                <div class="project-details">
+                    <p class="detail-label">The Challenge:</p>
+                    <p>To predict, in real-time, which users were likely to abandon their shopping carts and automatically trigger a personalized incentive email, eliminating manual intervention.</p>
+
+                    <p class="detail-label">My Process (Archival Entry):</p>
+                    <p>Developed a binary classification model (Random Forest) trained on user session data. Designed a CI/CD pipeline in Jenkins that automatically retrains the model on new data (Stage 1), performs performance testing (Stage 2), and uses Docker to containerize the optimized Flask API serving the predictions (Stage 3). This ensures quick, reliable model updates.</p>
+
+                    <p class="detail-label">Results & Impact:</p>
+                    <ul>
+                        <li><i class="fas fa-check-circle"></i> Reduced model deployment time to 5 minutes using Jenkins automation.</li>
+                        <li><i class="fas fa-check-circle"></i> Achieved prediction AUC score of 0.88 on the validation set.</li>
+                        <li><i class="fas fa-check-circle"></i> Implemented robust error handling for model version rollback in the deployment script.</li>
+                    </ul>
+                </div>
+                <div class="project-links">
+                    <!-- <a href="PROJECT_LIVE_DEMO_URL" target="_blank" class="live-link">Live Demo <i class="fas fa-external-link-alt"></i></a> -->
+                    <a href="https://github.com/pavankumar8374/cart_abondment" target="_blank" class="code-link">View Code <i class="fab fa-github"></i></a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <span class="project-tag">Academic Project | 2024</span>
+                <h3>AI Face Mask Detection System</h3>
+                <p class="stack-used">Stack: Python/TensorFlow, OpenCV, Flask, React, HTML/CSS</p>
+                <div class="project-details">
+                    <p class="detail-label">The Challenge:</p>
+                    <p>To build a low-latency, real-time system capable of detecting faces and classifying whether a mask is being worn, accessible via a web interface.</p>
+
+                    <p class="detail-label">My Process (Archival Entry):</p>
+                    <p>Trained a lightweight Convolutional Neural Network (CNN) using TensorFlow/Keras. Built a backend Flask API to handle image input and return predictions. Developed a responsive React frontend that captures webcam feed, sends frames to the API, and displays bounding boxes and classification results to the user.</p>
+                    
+                    <p class="detail-label">Results & Impact:</p>
+                    <ul>
+                        <li><i class="fas fa-check-circle"></i> Achieved 98\% accuracy in mask detection on the test set.</li>
+                        <li><i class="fas fa-check-circle"></i> Implemented asynchronous API calls in React to maintain a stable FPS on the client-side.</li>
+                        <li><i class="fas fa-check-circle"></i> Packaged the entire application using Docker Compose for easy local setup and portability.</li>
+                    </ul>
+                </div>
+                <div class="project-links">
+                    <!-- <a href="PROJECT_LIVE_DEMO_URL" target="_blank" class="live-link">Live Demo <i class="fas fa-external-link-alt"></i></a> -->
+                    <a href="PROJECT_GITHUB_URL" target="_blank" class="code-link">View Code <i class="fab fa-github"></i></a>
+                </div>
+            </div>
+
+            
+        </div>
+    </section>
+
+    <section id="skills" class="skills-section">
+        <div class="container">
+            <h2>02. Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h4>Languages</h4>
+                    <ul>
+                        <li>Python</li>
+                        <li>JavaScript (ES6+)</li>
+                        <li>Go</li>
+                        <li>SQL</li>
+                        <li>Bash/Shell</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h4>Frameworks & Libraries</h4>
+                    <ul>
+                        <li>Django / Django REST</li>
+                        
+                        <li>Node.js / Express</li>
+                        <li>Jinja2</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h4>Databases & Cloud</h4>
+                    <ul>
+                        
+                        <li>MongoDB</li>
+                        
+                        <li>AWS (EC2)</li>
+                        <li>Docker & Kubernetes (K8s)</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h4>Tools & Practices</h4>
+                    <ul>
+                        <li>Git & GitHub</li>
+                        <li>CI/CD (Jenkins/GitLab CI)</li>
+                        
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about-section">
+    <div class="container">
+        <h2>03. My Professional Journey</h2>
+        <div class="about-content">
+            <div class="bio">
+                <h3>My Story & Philosophy</h3>
+                <p>I transitioned into development out of a deep fascination with **automated infrastructure** and **intelligent systems**. My philosophy is rooted in the belief that software should be robust, maintainable, and thoroughly documented. This "personal archive" approach ensures that every project serves as a clear, traceable demonstration of my engineering discipline and commitment to best practices.</p>
+                <p class="currently-learning">**Currently Learning:** Deep dive into **Rust** for high-performance computing, and actively pursuing the **AWS Certified Cloud Practitioner** certification.</p>
+            </div>
+            
+            <div class="timeline">
+                <h3>Key Milestones (Academic & Self-Study)</h3>
+                <div class="timeline-item">
+                    <span class="year">2024 - Present</span>
+                    <h4>B.Tech Graduation & Specialization</h4>
+                    <p>Completed B.Tech in Computer Science. Focused on applying academic knowledge to real-world problems in DevOps and AI, delivering high-impact personal projects.</p>
+                </div>
+                <div class="timeline-item">
+                    <span class="year">2023</span>
+                    <h4>Core Skill Acquisition & Project Building</h4>
+                    <p>Intensive self-study and project development focused on Full-Stack fundamentals and foundational DevOps tools (Docker/CI/CD).</p>
+                </div>
+                <div class="timeline-item">
+                    <span class="year">2022</span>
+                    <h4>Academic Foundations</h4>
+                    <p>Specialized coursework in Machine Learning, Data Structures, and System Design. Established commitment to continuous technical learning.</p>
+                </div>
+            </div>
+            
+        </div>
+    </div>
+</section>
+
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2>04. Get In Touch</h2>
+            <p>I'm currently seeking roles focusing on scalable backend systems and cloud infrastructure. If you have an opportunity that aligns with my archive of experience, please reach out!</p>
+            <form class="contact-form" action="YOUR_FORM_SUBMISSION_ENDPOINT" method="POST">
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+                <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+                <button type="submit" class="primary-cta">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Your Name. Built with HTML, CSS, and a focus on Archival Documentation.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
